@@ -1,0 +1,109 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container{
+    height: 730px;
+    display: flex;
+    flex-direction: column;
+    background-size: cover;
+    background-image:url(car-3504910_1280.jpg);
+}
+
+.logo{
+    padding: 10px 0px 10px 30px;
+
+}
+
+.logo img{
+    height: 50px;
+    width: 50px;
+    cursor: pointer;
+    border-radius: 50%;
+    
+}
+
+.logo img:hover{
+    transform: translateY(-3px);
+}
+
+nav{
+    display: flex;
+    align-items: center;
+    gap: 670px;
+}
+
+.container nav ul{
+    display: flex;
+}
+
+.container nav ul li{
+    list-style-type: none;
+    padding-right: 40px;
+}
+
+.container nav ul li a{
+    text-decoration: none;
+    color: rgb(141, 235, 241);
+}
+
+.container nav ul li a:hover{
+    color: rgb(0, 174, 255)
+}
+.nav-button{
+    background-color: rgb(130, 193, 194);
+    color: rgb(14, 32, 36);
+    height: 25px;
+    width: 100px;
+    border-radius: 10px;
+    border: solid 1px black;
+    cursor: pointer;
+}
+
+.nav-button:hover{
+    color: rgb(117, 211, 255);
+    transform: translateY(-3px);
+    background-color: rgb(0, 0, 0);
+    border: solid 1px rgb(255, 255, 255);
+}
+
+.text{
+    color: rgb(141, 235, 241);
+    padding: 122px 180px 250px 320px;
+    text-align: left;
+    line-height: 41px;
+    text-shadow: 2px 2px 5px rgb(0, 174, 255);
+    
+}
+
+.text h1{
+    font-size: 41px;
+    font-family: "BBH Sans Bartle", sans-serif;
+}
+
+.text p{
+    font-size: x-large;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.btn button{
+    padding: 10px 10px;
+    width: 120px;
+    border-radius: 10px;
+    background-color: rgb(130, 193, 194);
+    border: solid 1px black;
+    gap:10px ;
+    
+}
+
+.text button:hover{
+     background-color: rgb(0, 0, 0);
+    border: solid 1px rgb(255, 255, 255);
+    color: aqua;
+}
+
+

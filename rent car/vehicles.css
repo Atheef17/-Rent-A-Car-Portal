@@ -1,0 +1,350 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container{
+    height: 730px;
+    display: flex;
+    flex-direction: column;
+    background-size: cover;
+    background-image:url(vaqqqqqqqqqqqqqqqqq.jpg);
+}
+
+
+.lebel{
+    padding: 25px;
+    width: 390px;
+    margin-left: 100px;
+}
+
+.lebel h1{
+    padding: 15px;
+    color:  rgb(141, 235, 241);
+    text-shadow: 1px 1px 4px rgb(0, 174, 255);
+    font-family: "BBH Sans Bartle", sans-serif;
+    font-family: "BBH Sans Bartle", sans-serif;
+    text-shadow: 2px 2px 5px rgb(0, 174, 255);
+}
+
+.lebel p{
+    padding: 10px;
+    color: rgb(141, 235, 241); 
+    text-shadow: 1px 1px 4px rgb(0, 174, 255);
+    font-family: "BBH Sans Bartle", sans-serif;
+    text-shadow: 2px 2px 5px rgb(0, 174, 255);
+}
+
+.lebel p a{
+    color:  rgb(141, 235, 241);
+    text-shadow: 1px 1px 4px rgb(0, 174, 255);
+    font-family: "BBH Sans Bartle", sans-serif;
+    text-shadow: 2px 2px 5px rgb(0, 174, 255);
+}
+
+.lebel p a:hover{
+    color: rgb(255, 255, 255);
+}
+
+.name input{
+    padding: 10px;
+    border-radius: 5px;
+    font-size: 10px;
+    padding-left: 13px;
+}
+
+.name{
+    padding: 15px;
+}
+
+.em input{
+    padding: 10px;
+    border-radius: 5px;
+    font-size: 10px;
+    margin-bottom: 15px;
+    width: 300px;
+}
+
+.em textarea{
+    padding: 10px;
+    border-radius: 5px;
+    font-size: 10px;
+    margin-bottom: 15px;
+    width: 300px;
+}
+.em {
+    padding: 0px 15px 15px 15px;
+}
+
+.em br{
+    padding: 15px;
+}
+
+.chk {
+    padding: 0px 15px 15px 15px; 
+}
+
+.chk label{
+    color: rgb(141, 235, 241); 
+}
+
+.chk label a{
+    color: rgb(141, 235, 241); 
+}
+
+.chk label a:hover{
+    color: rgb(255, 255, 255);
+}
+
+.lebel button{
+    padding: 10px 15px 10px 15px;
+    margin: 0px 15px 15px 15px;
+    width: 300px;
+    background-color: rgb(41, 41, 102);
+    color: #fff;
+    border: 0.1px solid white;
+    cursor: pointer;
+}
+
+.lebel button:hover{
+    background-color: rgb(31, 34, 34);
+}
+
+.btn{
+    display: flex;
+    padding: 15px 15px 15px 0px;
+}
+
+.btn button{
+    width: 140px;
+    background-color: transparent;
+    border: 0.1px solid white;
+    cursor: pointer;
+}
+
+.btn button:hover{
+    font-size: 14px;
+}
+
+.btn button img{
+    height: 15px;
+    width: 15px;
+}
+
+.logo{
+    padding: 10px 0px 10px 30px;
+
+}
+
+.logo img{
+    height: 50px;
+    width: 50px;
+    cursor: pointer;
+    border-radius: 50%;
+}
+
+.logo img:hover{
+    transform: translateY(-3px);
+}
+
+nav{
+    display: flex;
+    align-items: center;
+    gap: 670px;
+}
+
+.container nav ul{
+    display: flex;
+}
+
+.container nav ul li{
+    list-style-type: none;
+    padding-right: 40px;
+}
+
+.container nav ul li a{
+    text-decoration: none;
+    color: rgb(141, 235, 241);
+    font-family: "BBH Sans Bartle", sans-serif;
+    text-shadow: 2px 2px 5px rgb(0, 174, 255);
+}
+
+.container nav ul li a:hover{
+    color: rgb(0, 174, 255)
+}
+.nav-button{
+    background-color: rgb(130, 193, 194);
+    color: rgb(14, 32, 36);
+    height: 25px;
+    width: 100px;
+    border-radius: 10px;
+    border: solid 1px black;
+    cursor: pointer;
+}
+
+.nav-button:hover{
+    color: rgb(117, 211, 255);
+    transform: translateY(-3px);
+    background-color: rgb(0, 0, 0);
+    border: solid 1px rgb(255, 255, 255);
+}
+
+.shop1 {
+    text-align: center;
+    padding: 40px ;
+    background:rgb(167, 183, 184);
+    width: 1342px;
+    margin: 0 auto;
+}
+
+.shop1 h1{
+    text-shadow: 2px 2px 8px rgb(94, 91, 91);
+}
+
+.display {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    max-width: auto;
+    margin: 0px auto;
+    align-items: center;
+    justify-content: center;
+}
+
+.jjj{
+    display: flex;
+    gap: 35px;
+    padding: 10px;
+    justify-content: space-between;
+}
+
+.card {
+    width: 300px;
+    height: 400px;
+    border: 1px solid black;
+    background: rgb(221, 244, 245);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    box-shadow: 0 20px 20px 0 rgba(0, 0, 0, 0.2), 0 10px 10px 0 rgba(0, 0, 0, 0.25);
+    text-align: left;
+}
+
+.card img {
+    width: 300px;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 15px;
+    padding: 10px;
+    cursor: pointer;
+}
+
+.card p{
+    padding: 10px;
+}
+
+.card img:hover{
+    transform: translateY(-5px);
+}
+
+.shop1 h1{
+    padding: 20px;
+}
+
+.card button{
+    color: rgb(171, 190, 190);
+    border: 1px solid rgb(3, 3, 3);
+    border-radius: 5px;
+    padding: 7px;
+    background-color: rgb(0, 0, 0);
+    cursor: pointer;
+}
+
+.card button:hover{
+    color: rgb(0, 0, 0);
+    background-color: rgb(255, 255, 255);
+    border: 2px solid rgb(3, 3, 3);
+}
+
+    .footer{
+        background-color: black;
+        height: 250px;
+    }
+
+    .content{
+        display: flex;
+        justify-content: center;
+        gap: 140px;
+        padding: 50px 50px 0px 50px;
+        color: #ffffff;
+    }
+
+    .links h1{
+        margin-bottom: 15px;
+    }
+
+    .get h1{
+        margin-bottom: 15px;
+    }
+
+    .social h1{
+        margin-bottom: 15px;
+    }
+
+    .image{
+        width: 200px;
+        height: 200px;
+    }
+
+    .image img{
+        width: 150px;
+        height: 150px;
+        border-radius: 50%;
+    }
+
+    .get p{
+        margin-bottom: 5px;
+    }
+
+    .pic{
+        display: flex;
+        gap: 10px;
+    }
+
+
+    .pic img{
+        height: 30px;
+        width: 30px;
+        display: flex;
+        gap: 10px;
+        cursor: pointer;
+        border: #ffffff 1px solid;
+        border-radius: 50%;
+        padding: 1px;
+    }
+
+    .pic img:hover{
+        transform: translateY(-3px);
+        border: #6b92bb 2px solid;
+        padding: 2px;
+    }
+
+    .links ul li a{
+        text-decoration: none;
+        color: #ffffff;
+        
+    }
+
+    .links ul li{
+        list-style-type: none;
+        margin-bottom: 5px;
+    }
+
+    .links ul li a:hover{
+        color: aquamarine;
+        transform: translateY(-3px);
+    }
